@@ -1,10 +1,10 @@
 {
-  "club_name": "RHOMBUS CLUB",
-  "total_members": 285,
+  "club_name": "Rhombus Club",
+  "total_members": 286,
   "member_records": null,
   "members_available": false,
   "members_error": "HTTP 404: {\"code\":403,\"message\":\"An internal error has occurred. Please contact Chess.com Developer's Forum for further help https://www.chess.com/club/chess-com-developer-community .\"}",
   "newest_members": [],
-  "updated_at": "2026-12-15T13:52:51.511425+00:00",
+  "updated_at": "2026-12-16T01:23:49.807330+00:00",
   "data_note": "Member records are grouped by activity and may not represent a complete roster."
 }
